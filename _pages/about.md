@@ -21,11 +21,12 @@ I am Zhichao Huang, a Ph.D. student from the College of Computer Science, Sichua
 
 Email: [2025323042024@stu.scu.edu.cn](mailto:2025323042024@stu.scu.edu.cn)
 
-My research interests include multimodal learning, multi-view clustering, and robust representation learning.
+My research interests include AI4Physics, multimodal learning, and robust representation learning.
 Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 
 # 🔥 News
-- *2026.02*: &nbsp;🎉🎉   
+
+- *September 2026* — Our paper [Robust Multi-view Clustering against Imperfect Information](https://openreview.net/forum?id=1FPjSicyVu) was accepted to **NeurIPS 2026**.
 
 # 📝 Publications
 
@@ -33,9 +34,13 @@ Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 **Zhichao Huang**, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
 *NeurIPS 2026* · [arXiv](https://arxiv.org/abs/2606.04343) · [Code](https://github.com/XLearning-SCU/2026-NeurIPS-PLCI)
 
-# 🤝 Academic Service
+<h1 id="-academic-service">Academic Services</h1>
 
-Conference reviewer for **ICLR**, **CVPR**, and **AAAI**.
+## <i class="fas fa-users" style="color: #b400a4" aria-hidden="true"></i> Conference Reviewer
+
+- International Conference on Learning Representations (ICLR)
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+- AAAI Conference on Artificial Intelligence (AAAI)
 
 # 📖 Educations
 - *2025.04 - now*, I'm currently pursuing the PhD degree with the School of Computer Science, Sichuan University.
