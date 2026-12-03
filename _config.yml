@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zhichao Huang"
-description              : "A PhD Candidate in AI."
+description              : "A Ph.D student at Sichuan University"
 repository               : "zch1102/zch1102.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,8 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Zhichao Huang"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "Sichuan University"
+  avatar           : "https://avatars.githubusercontent.com/u/184601930?v=4"
   location         : "Chengdu, China"
   employer         :
   pubmed           : 

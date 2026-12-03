@@ -27,7 +27,15 @@ Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 # 🔥 News
 - *2026.02*: &nbsp;🎉🎉   
 
-# 📝 Publications 
+# 📝 Publications
+
+**[Robust Multi-view Clustering against Imperfect Information](https://openreview.net/forum?id=1FPjSicyVu)**<br>
+**Zhichao Huang**, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
+*NeurIPS 2026* · [arXiv](https://arxiv.org/abs/2606.04343) · [Code](https://github.com/XLearning-SCU/2026-NeurIPS-PLCI)
+
+# 🤝 Academic Service
+
+Conference reviewer for **ICLR**, **CVPR**, and **AAAI**.
 
 # 📖 Educations
 - *2025.04 - now*, I'm currently pursuing the PhD degree with the School of Computer Science, Sichuan University.
