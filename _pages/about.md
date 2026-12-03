@@ -19,8 +19,6 @@ redirect_from:
 
 I am Zhichao Huang, a Ph.D. student from the College of Computer Science, Sichuan University, China.
 
-Email: [2025323042024@stu.scu.edu.cn](mailto:2025323042024@stu.scu.edu.cn)
-
 My research interests include AI4Physics, multimodal learning, and robust representation learning.
 Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 
@@ -34,9 +32,9 @@ Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 **Zhichao Huang**, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
 *NeurIPS 2026* · [arXiv](https://arxiv.org/abs/2606.04343) · [Code](https://github.com/XLearning-SCU/2026-NeurIPS-PLCI)
 
-<h1 id="-academic-service">Academic Services</h1>
+<h1 id="-academic-service"><i class="fas fa-users" style="color: #b400a4" aria-hidden="true"></i> Academic Services</h1>
 
-## <i class="fas fa-users" style="color: #b400a4" aria-hidden="true"></i> Conference Reviewer
+## Conference Reviewer
 
 - International Conference on Learning Representations (ICLR)
 - IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
