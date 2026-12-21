@@ -28,9 +28,15 @@ Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 
 # 📝 Publications
 
-**[Robust Multi-view Clustering against Imperfect Information](https://openreview.net/forum?id=1FPjSicyVu)**<br>
-**Zhichao Huang**, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
-*NeurIPS 2026* · [arXiv](https://arxiv.org/abs/2606.04343) · [Code](https://github.com/XLearning-SCU/2026-NeurIPS-PLCI)
+<ol class="publication-list">
+  <li>
+    Robust Multi-view Clustering against Imperfect Information<br>
+    <strong>Zhichao Huang</strong>, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
+    <a href="https://openreview.net/forum?id=1FPjSicyVu">NeurIPS 2026</a> /
+    <a href="https://arxiv.org/pdf/2606.04343">PDF</a> /
+    <a href="https://github.com/XLearning-SCU/2026-NeurIPS-PLCI">Code</a>
+  </li>
+</ol>
 
 <h1 id="-academic-service"><i class="fas fa-users" style="color: #b400a4" aria-hidden="true"></i> Academic Services</h1>
 
