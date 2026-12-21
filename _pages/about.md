@@ -42,6 +42,3 @@ Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
 
 # 📖 Educations
 - *2025.04 - now*, I'm currently pursuing the PhD degree with the School of Computer Science, Sichuan University.
-
-
-# 💻 Internships
