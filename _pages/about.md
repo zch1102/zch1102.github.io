@@ -3,6 +3,7 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
+plci_url: "https://neurips.cc/virtual/2026/poster/156004"
 redirect_from: 
   - /about/
   - /about.html
@@ -17,22 +18,22 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Zhichao Huang, a Ph.D. student from the College of Computer Science, Sichuan University, China.
+I am [Zhichao Huang]({{ site.author.googlescholar }}), a Ph.D. student from the College of Computer Science, Sichuan University, China.
 
 My research interests include AI4Physics, multimodal learning, and robust representation learning.
-Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/).
+Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/people/).
 
 # 🔥 News
 
-- *September 2026* — Our paper [Robust Multi-view Clustering against Imperfect Information](https://openreview.net/forum?id=1FPjSicyVu) was accepted to **NeurIPS 2026**.
+- *September 2026* — Our paper [Robust Multi-view Clustering against Imperfect Information]({{ page.plci_url }}) was accepted to **NeurIPS 2026**.
 
 # 📝 Publications
 
 <ol class="publication-list">
   <li>
     Robust Multi-view Clustering against Imperfect Information<br>
-    <strong>Zhichao Huang</strong>, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
-    <a href="https://openreview.net/forum?id=1FPjSicyVu">NeurIPS 2026</a> /
+    <a href="{{ site.author.googlescholar }}"><strong>Zhichao Huang</strong></a>, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
+    <a href="{{ page.plci_url }}">NeurIPS 2026</a> /
     <a href="https://arxiv.org/pdf/2606.04343">PDF</a> /
     <a href="https://github.com/XLearning-SCU/2026-NeurIPS-PLCI">Code</a>
   </li>

@@ -9,7 +9,13 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    <h3 class="author__name">
+      {% if author.googlescholar %}
+        <a href="{{ author.googlescholar }}">{{ author.name }}</a>
+      {% else %}
+        {{ author.name }}
+      {% endif %}
+    </h3>
     {% assign bio = author.bio | default: site.description %}
     {% if bio %}<p class="author__bio">{{ bio }}</p>{% endif %}
   </div>
@@ -200,7 +206,7 @@
         <a href="https://vine.co/u/{{ author.vine }}"><i class="fab fa-fw fa-vine" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.googlescholar %}
-        <a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap"></i></a>
+        <a href="{{ author.googlescholar }}" aria-label="Google Scholar"><i class="fas fa-fw fa-graduation-cap"></i></a>
       {% endif %}
       {% if author.pubmed %}
         <a href="{{ author.pubmed }}"><i class="ai ai-pubmed-square ai-fw"></i></a>
