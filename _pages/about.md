@@ -33,7 +33,7 @@ Currently, I’m a student of [Professor Peng](https://xlearning-lab.com/people/
   <li>
     Robust Multi-view Clustering against Imperfect Information<br>
     <a href="{{ site.author.googlescholar }}"><strong>Zhichao Huang</strong></a>, Haochen Zhou, Hao Wang, Mouxing Yang, Xi Peng<br>
-    <a href="{{ page.plci_url }}">NeurIPS 2026</a> /
+    <a href="https://nips.cc/">NeurIPS 2026</a> /
     <a href="https://arxiv.org/pdf/2606.04343">PDF</a> /
     <a href="https://github.com/XLearning-SCU/2026-NeurIPS-PLCI">Code</a>
   </li>
